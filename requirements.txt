@@ -1,0 +1,17 @@
+# Mashup Program Dependencies
+# Install with: pip install -r requirements.txt
+
+# YouTube search and download
+youtube-search-python>=1.6.6
+yt-dlp>=2023.11.16
+
+# Video/Audio processing
+moviepy>=1.0.3
+pydub>=0.25.1
+
+# Web application (for Program 2)
+flask>=3.0.0
+flask-mail>=0.9.1
+
+# Email validation
+email-validator>=2.1.0
